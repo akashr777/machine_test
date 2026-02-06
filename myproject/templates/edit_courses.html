@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Course</title>
+</head>
+<body>
+    <h3>Edit Course</h3>
+    <form action="" method="post">
+        {% csrf_token %}
+        <div class="form-control">
+            <label for="">Course Name</label>
+            <input type="text" name="course_name" placeholder="Course name" value="{{objj.course_name}}" required>
+        </div>
+        <div class="form-control">
+            <label for="">Course Code</label>
+            <input type="text" name="course_code" placeholder="Course code" value="{{objj.course_code}}" required>
+        </div>
+        <div class="form-control">
+            <label for="">Duration</label>
+            <input type="text" name="course_duration" placeholder="course_duration" value="{{objj.duration}}" required>
+        </div>
+    <button type="submit">Add Course</button>
+    </form>
+</body>
+</html>
